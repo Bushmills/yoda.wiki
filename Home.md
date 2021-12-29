@@ -1,5 +1,5 @@
 Welcome to the yoda wiki!
 
-- (Where yoda differs from Forth)[[Differences]]
+- ((Where yoda differs from Forth))[[Differences]]
 
 
