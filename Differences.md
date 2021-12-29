@@ -4,7 +4,8 @@
 
 * specific words where deviating from ANS:  
     - <#  
-      expects single, not double  
+      expects single, not double.  
+      yoda doesn't know doubles and has no support for those  
     - query  
       actually not sure  
     - evaluate  
