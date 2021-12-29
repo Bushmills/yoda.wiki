@@ -1,5 +1,5 @@
 * concepts:  
-    (optional) forward references
+    (optional) forward references  
     not exactly a purely incremental compiler
 
 * specific words:  
