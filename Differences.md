@@ -1,5 +1,5 @@
 * concepts:  
-** (optional) forward references
+    (optional) forward references
 
 * specific words:  
-**  <#        (expects single, not double)
+    <#        (expects single, not double)
