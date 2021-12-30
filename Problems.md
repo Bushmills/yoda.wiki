@@ -4,4 +4,4 @@ Another thought is to use the detokeniser, which, when encountering does>, adds 
 Yet another possibility is to store code following does> into an array associated with the defining word, and inline (copy) it into the created words. This actually seems the least effort method to try. Experience shows that does> parts of defining words don't tend to be pages long, therefore the forced inlining should be bearable.
 This approach would ask for rerouting detokeniser/optimiser output which is a simple enough thing to do.
 
-* 2/  mod  behave like their unsigned counterparts. They still lack knowledge that a number with msb set is to be treated as negative number.  / should be ok now.
+* 2/ behaves like its unsigned counterparts. They still lack knowledge that a number with msb set is to be treated as negative number.  / and mod should be ok now.
