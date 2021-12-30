@@ -6,6 +6,7 @@
     - <#  
       expects single, not double.  
       yoda doesn't know doubles and has no support for those  
+    - / is truncating, not floored  
     - query  
       actually not sure  
     - evaluate  
