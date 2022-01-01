@@ -18,8 +18,9 @@
     - words  
       without user defined vocabularies, words can't display words in only the context vocabulary, as there is none. "context vocabularies" do exist, but not as named vocabularies, made context by executing them. Therefore will words just display words in all populated vocabularies (4 exist, but not all of them are necessarily populated), each vocabulary under a header displaying its purpose:  stateless, interpret, compile and unresolved.  
     - r> >r  
-      return stack is not actually used to hold return addresses. yoda won't complain if "return stack" is used in an unbalanced way.  
-    - parse  
-      probably different, must check  
-    - convert  
-      most likely different, must check.  
+      return stack is not used to hold return addresses. yoda won't complain if "return stack" is used in an unbalanced way.  
+    - parse  ( c -- )  ( string: -- $1 )  
+      parses input for delimiting character with ASCII c and places parsed portion as top item on string stack
+    - convert  ( x -- ) ( string: -- $1 )  
+      converts numeric x to string, pushed to string stack
+      
