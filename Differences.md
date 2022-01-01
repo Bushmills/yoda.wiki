@@ -22,5 +22,11 @@
     - parse  ( c -- )  ( string: -- $1 )  
       parses input for delimiting character with ASCII c and places parsed portion as top item on string stack
     - convert  ( x -- ) ( string: -- $1 )  
-      converts numeric x to string, pushed to string stack
-      
+      converts numeric x to string, pushed to string stack  
+    - from / from$   replace read-file for inclusion of source.  
+      while from parses a space delimited string from input, from$ takes file name from string stack.  
+      Files without slash in their name are searched for through list of library dirs (configuration item).  
+      from works nicely with forward referenced items in resolving library files which aren't conditionally  
+      included from postlib:   need ( word ) foo from ( file ) bar
+
+ 
