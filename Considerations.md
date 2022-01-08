@@ -8,3 +8,7 @@ Items I'm not sure whether adding or implementing those would be of advantage.
 
 * #### move help text to separate file.
     Parse text, allowing some sort of hyperlinking -> integrated documentation wiki
+
+* #### rename yoda to 0x18afde
+    this would make it unnecessary to come up with some weird wording for what the acronym "yoda" stands for -
+    yoda would then merely by the radix 36 output of the name 0x18afde
