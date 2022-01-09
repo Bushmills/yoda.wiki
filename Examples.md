@@ -20,7 +20,7 @@ These wouldn't work unmodified in standards conforming Forths because of picture
 There's also the use of >>, which is merely an alias of rshift, and the constant bits, which would be"cell 3 lshift". Both are trifles to add to Forth, and no standards breakers.
 
 ### section demos
-Hardly any language introduced doesn't come with a very inefficient recursive implementation calculating a fibonacci number by recursing twice into itself and add the two results. Given the omnipresence of example code for that demo, yoda is almost required to come with its own version of it:
+Hardly any language introduced doesn't come with a very inefficient recursive implementation calculating a fibonacci number by recursing twice into itself and adding the two results. Given the omnipresence of example code for that demo, yoda is almost required to come with its own version of it:
 
 [inefficient recursive fibonacci](https://github.com/Bushmills/yoda/blob/main/tests/fibo) The first definition, fibo, implements it, with comments showing syntactical correspondence with what you may be more familiar with. Forth would generally lack the "lest" flow control construct, but shouldn't pose problems with adding it. "lest" is a conditional exit, the functional equivalent to "0= ?exit" when compiled into a word, and doing the equivalent of "0= if 0 parse 2drop then", ignoring rest of input line, when used in interpretative mode.
 
