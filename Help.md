@@ -1,17 +1,20 @@
 Help is of course appreciated, especially in the fields where yoda is lacking.
 
 ### Documentation
-For immediate help, not requiring a lot of preparations, word has been provided to
-aid documenting yet undocumented words.  
+For immediate help, not requiring a lot of preparations, a word toa id documenting yet
+undocumented words has been provided.  
 Assuming that yoda can be run, its documentation directory exists and has been populated,
 and a suitable editor can be found, executing  
+
     `yoda undoc`  
+
 will look for another yet undocumented word, create a partly filled in template file and
 opens that file in the editor. All it takes now is filling the gaps, especially stack effects
 and description, of the words under description. Save the edited files, eventually commit and
-push those to your remote clone, and issue a pull request
+push those to your remote clone, and issue a pull request.
 As many words match their Forth counterparts, even without detailed knowledge of yoda is it
-be possible to create a valuable contribution this way.
+be possible to create a valuable contribution this way.  
+Words picked for documenting are apparently in random order, reducing boredom.
 
 ### Testing
 The importance of testing is obvious. As far does yoda not have or use an automated test suite.
