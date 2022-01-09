@@ -6,6 +6,8 @@ Items I'm not sure whether adding or implementing those would be of advantage.
 * #### move interpreter into primitives and launch from there, rather than compiling from postlib when needed
     seriously considering this.
 
+* #### considering to merge yoda and primitives.sh into a single file  
+
 * #### move help text to separate file.
     Parse text, allowing some sort of hyperlinking -> integrated documentation wiki
 
