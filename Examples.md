@@ -15,4 +15,4 @@ with many Forths:
 
 These wouldn't work unmodified in standards conforming Forths because of pictured number conversion. that's the <# ... #> sequences, expecting only single length numbers.  <# would need redefinition in Forth to generate functional code (and probably break future words using it).
 
-There's also the use of >>, which is merely an alias of rshift, and the constant bits, which would be"cell 3 lshift". Both a trifles to add to Forth, and no standards breakers.
+There's also the use of >>, which is merely an alias of rshift, and the constant bits, which would be"cell 3 lshift". Both are trifles to add to Forth, and no standards breakers.
