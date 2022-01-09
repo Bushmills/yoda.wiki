@@ -26,7 +26,7 @@ Hardly any language introduced doesn't come with a very inefficient recursive im
 
 ### section toys
 [Conway's Game of Life](https://github.com/Bushmills/yoda/blob/main/tests/gol) Originally coded as a benchmark, this was ported to yoda for the same purpose, allowing a rough performance comparison, and now published following a request for some yoda demonstration code at a time when there wasn't much of it.  
-![Conway's Game of Life screenshot]((http://snap.scarydevilmonastery.net/1641733656632906681d.png))
+![Conway's Game of Life screenshot](http://snap.scarydevilmonastery.net/1641733656632906681d.png)
 
 Porting this back to Forth is feasible, but not trivial. Reason is that I "tweaked" this version a tiny bit, taking advantage of a few aspects of yoda to remove a few words originally meant to generalise this code, foremost that a yoda cell holds one integer. I also use yoda's string stack for output, but, on the up side, added the "table" defining word - other versions don't, as its use would often introduce a small but measurable performance hitch. Not so with yoda, generated code is identical with pedestrian code  ( create ...  value , value ,    and later   cells table + @ ), therfore no performance loss but slighly increased readability.
 Meant to compare performance is also the reason for the complete lack of any dynamic optimisation scheme which takes arena contents into account.
