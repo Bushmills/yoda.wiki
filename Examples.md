@@ -13,6 +13,6 @@ with many Forths:
     8 and 63 in yoda.conf, no need for multiples of 8.
 ![wdump screenshot](http://snap.scarydevilmonastery.net/1641730745526669803d.png)
 
-These wouldn't work unmodified in standards conforming Forths because of pictured number conversion. that's the <# ... #> sequences, expecting only single length numbers.  <# would need redefinition in Forth to generate functional code (and possible break future words using it).
+These wouldn't work unmodified in standards conforming Forths because of pictured number conversion. that's the <# ... #> sequences, expecting only single length numbers.  <# would need redefinition in Forth to generate functional code (and probably break future words using it).
 
 There's also the use of >>, which is merely an alias of rshift, and the constant bits, which would be"cell 3 lshift". Both a trifles to add to Forth, and no standards breakers.
