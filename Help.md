@@ -24,6 +24,10 @@ and bugs which as far went undetected of which yoda is undoubtedly still likely 
 Especially in need of testing are signed and unsigned operation of all kinds. Anything which can
 cause a wrap around of number ranges by overflow or sign change is under scrutiny, from a simple
 1+, signed and unsigned comparison, to loop, +loop, next, along with any arithmetic operation.
+Yoda employs the strategy of trying to make sure that no out-of-range numbers are pushed or stored
+after generated, and let operations taking those as input assume they're not out of range. "Out of range"
+meaning here "no number with any bit above msb set stored in memory or on stack", though there
+exist still words which sanitise their input by ANDing with maxuint, unnecessarily in most cases.
 
 ### Extending
 adding useful libs to teach yoda new tricks is of course also desirable, though not the highest
