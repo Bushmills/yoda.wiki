@@ -35,6 +35,7 @@ yoda provides a few exploration facilitations which can help finding your way th
    For translating a single function name to word name, strip the function name of everything
    except the number, push it to stack and execute `.name` - example: `1264 .name`  
    To convert a single word name to its function name, tick it and prepend the function name prefix,
-   which is by default "function_". Example:   `' words .`  ( 1264 -> function_1264 )
+   which is by default "function_". Example:   `' words .`  ( may give 1264, in which case function name
+   is function_1264. Number may differ, though)
    
    
