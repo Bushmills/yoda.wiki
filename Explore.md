@@ -9,7 +9,9 @@ yoda provides a few exploration facilitations which can help finding your way th
    uses the information of "where" to open file in editor and jump to line.  
    Requires either a supported editor, or adding support for those not yet supported (which is  
    generally easy to do). Editor needs to be able to jump to specified line.  
-   Example: `review quit`
+   Example: `review quit`  
+   The currently supported editors are [these](https://github.com/Bushmills/yoda/blob/main/lib/fix), and also
+   how support for those was added.
 * about \<word>  
    show information about word  
    at this time, for only about half of all words has information been written, with tendency increasing.  
