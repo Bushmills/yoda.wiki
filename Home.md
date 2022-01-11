@@ -1,7 +1,8 @@
 Welcome to the yoda wiki!
 
-* [Where yoda differs from Forth](Differences)  
+* [Where yoda differs from Forth](Differences)
 * [Example code](Examples)
-* [Problems](Problems)  
-* [Wishing to help?](Help)  
-* [Thoughts and Considerations](Considerations)  
+* [How to explore yoda?](Explore)
+* [Problems](Problems)
+* [Wishing to help?](Help)
+* [Thoughts and Considerations](Considerations)
