@@ -15,7 +15,11 @@ and description, of the words under description. Save the edited files, eventual
 push those to your remote clone, and issue a pull request.
 As many words match their Forth counterparts, even without detailed knowledge of yoda is it
 possible to create a valuable contribution this way.  
-Words picked for documenting are apparently in random order, reducing boredom.
+Words picked for documenting are apparently in random order, reducing boredom.  
+Also, while I try to keep the misc informative bits about yoda in sync with changes to yoda, I
+may have missed to update some, which then still give already outdated information. Should you
+find a piece of documentation which clearly doesn't correspond with how yoda is behaving, I am
+of course very interested to learn about those, the sooner the better.
 
 ### Testing
 The importance of testing is obvious. As far exist only a few tests, using words `expected` and
