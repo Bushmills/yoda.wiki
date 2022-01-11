@@ -5,7 +5,7 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     which may be harder to recreate, and am therefore inclined to skip such a feature.
 
 * #### move interpreter into primitives and launch from there, rather than compiling from postlib when needed
-    seriously considering this.
+    seriously considering this, launching quit when no command line was specified
 
 * #### move help text to separate file.
     Parse text, allowing some sort of hyperlinking -> integrated documentation wiki, which could at the same time
