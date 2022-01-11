@@ -16,7 +16,4 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     yoda would then merely be the numeric radix 36 representation of the name 0x18afde and mostly used because
     of matter of convenience.
 
-* #### thinking of changing function name prefix from "function" to "yoda"
-    to make it immediately clear who is responsable for a function with such a name.
-
 * #### remove topics documentation items and link to github wiki instead.
