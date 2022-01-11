@@ -17,3 +17,4 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     of matter of convenience.
 
 * #### remove topics documentation items and link to github wiki instead.
+    or wget/curl them from yoda files directory if not locally installed, for a choice of offline/online texts
