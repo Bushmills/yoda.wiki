@@ -18,7 +18,8 @@ possible to create a valuable contribution this way.
 Words picked for documenting are apparently in random order, reducing boredom.
 
 ### Testing
-The importance of testing is obvious. As far does yoda not have or use an automated test suite.
+The importance of testing is obvious. As far exist only a few tests, using words `expected` and
+`check` from the check library.
 There is therefore plenty of space in this field to contribute eradicating all the little quirks
 and bugs which as far went undetected of which yoda is undoubtedly still likely to suffer from.  
 Especially in need of testing are signed and unsigned operation of all kinds. Anything which can
