@@ -33,7 +33,7 @@ yoda provides a few exploration facilitations which can help finding your way th
    Usually you wouldn't be interested in the bash function names that much, but there are
    situations where the desire to know the function -> word name mapping may arise.  
    For translating a single function name to word name, strip the function name of everything
-   except the number, push it to stack and execute `.name` - example: `1264 .name`  
+   except the number, push it to stack and execute `.name`. Example: `1264 .name`  
    To convert a single word name to its function name, tick it and prepend the function name prefix,
    which is by default "function_". Example:   `' words .`  ( may give 1264, in which case function name
    is function_1264. Number may differ, though)
