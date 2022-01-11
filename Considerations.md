@@ -28,5 +28,5 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     Error handler needs attention - highlighting error word on printed input line still
     requires access to input line as it was before processing started. Maybe, remove
     "evaluate" which operates from tib, use evaluate$ and keep original line in tib for
-    error - not much gained but an eliminated "evaluate" word which could then redefined
+    error - not much gained but an eliminated "evaluate" word which could then be redefined
     to work on address, count instead.
