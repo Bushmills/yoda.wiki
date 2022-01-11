@@ -26,5 +26,7 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     on modifying string stack items from evaluated string, but I think there shouldn't
     be any, as evaluated line is transferred to environment variable before evaluation.  
     Error handler needs attention - highlighting error word on printed input line still
-    requires access to input line as it was before processing started.
-
+    requires access to input line as it was before processing started. Maybe, remove
+    "evaluate" which operates from tib, use evaluate$ and keep original linie in tib for
+    error - not much gained but an eliminated "evaluate" word which could then redefined
+    to work on address, count instead.
