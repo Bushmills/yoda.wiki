@@ -22,7 +22,7 @@ The importance of testing is obvious. As far exist only a few tests, using words
 `check` from the check library.
 There is therefore plenty of space in this field to contribute eradicating all the little quirks
 and bugs which as far went undetected of which yoda is undoubtedly still likely to suffer from.  
-Especially in need of testing are signed and unsigned operation of all kinds. Anything which can
+Especially in need of testing are signed and unsigned operations of all kinds. Anything which can
 cause a wrap around of number ranges by overflow or sign change is under scrutiny, from a simple
 1+, signed and unsigned comparison, to loop, +loop, next, along with any arithmetic operation.
 Yoda employs the strategy of trying to make sure that no out-of-range numbers are pushed or stored
