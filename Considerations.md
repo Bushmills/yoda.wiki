@@ -23,4 +23,8 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     only few places where it's used internally, not even exposing it in yoda.  
     I might settle for using top of string stack consequently (which is already
     done with exposed evaluate$) - still hesitating because need to explore effects
-    on modifying string stack items from evaluated string.
+    on modifying string stack items from evaluated string, but I think there shouldn't
+    be any, as evaluated line is transferred to environment variable before evaluation.  
+    Error handler needs attention - highlighting error word on printed input line still
+    requires access to input line as it was before processing started.
+
