@@ -1,29 +1,35 @@
 yoda provides a few exploration facilitations which can help finding your way through it quickly:  
-* see \<word>  
+* `see` \<word>  
    "decompile" a word, showing the corresponding bash function and generated code.  
    Example: `see quit`
-* where \<word>  
+* `where` \<word>  
    show file name and line where a word was defined  
    Example: `where quit`
-* review \<word>  
-   uses the information of "where" to open file in editor and jump to line.  
+* `review` \<word>  
+   uses the information of `where` to open file in editor and jump to line.  
    Requires either a supported editor, or adding support for those not yet supported (which is  
    generally easy to do). Editor needs to be able to jump to specified line.  
    Example: `review quit`  
    The currently supported editors are [these](https://github.com/Bushmills/yoda/blob/main/lib/fix), and also
    how support for those was added.
-* about \<word>  
+* `about` \<word>  
    show information about word  
    at this time, for only about half of all words has information been written, with tendency increasing.  
    Example: `about quit`
-* doc \<word>
-   similar to about, but open about text in the editor.  
+* `doc` \<word>
+   similar to `about`, but open about text in the editor.  
    Example: `doc quit`
-* help  
+* `help`
    a page of static help text
-* topics
+* `topics`
    overview of descriptions of selected topics.
-* \<u> topic
-   open one of the topics shown in the output of execution of word "topics" above:  
+* \<u> `topic`
+   open one of the topics shown in the output of execution of word `topics` above:  
    specify the number which is written left of the topic name as "u".  
    Not all topics have been filled with informative text at this time.
+* `crossref`
+   produces a list of bash function names, along with their corresponding yoda word names.
+   Usually you wouldn't be interested in the bash function names that much, but there are
+   situations where the desire to know the function -> word name mapping may arise.  
+   For translating a single function name to word name, strip the function name of everything
+   except the number, push it to stack and execute `.name`
