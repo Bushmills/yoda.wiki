@@ -6,11 +6,6 @@ Items I'm not sure whether adding or implementing those would be of advantage.
 * #### move interpreter into primitives and launch from there, rather than compiling from postlib when needed
     seriously considering this.
 
-* #### considering to merge yoda and primitives.sh into a single file  
-    this step would undo the need for yoda to know its own location only to find its primitives, making code to deal
-    with the case of primitives not found superfluous, and solves the quirk that `review` opens primitives.sh in
-    order to display constants and variables defined in yoda
-
 * #### move help text to separate file.
     Parse text, allowing some sort of hyperlinking -> integrated documentation wiki
 
