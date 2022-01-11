@@ -8,7 +8,7 @@ yoda provides a few exploration facilitations which can help finding your way th
 * review \<word>  
    uses the information of "where" to open file in editor and jump to line.  
    Requires either a supported editor, or adding support for those not yet supported (which is  
-   generally easy to do). Editor needs to be able to jump to specified line.
+   generally easy to do). Editor needs to be able to jump to specified line.  
    Example: `review quit`
 * about \<word>  
    show information about word  
