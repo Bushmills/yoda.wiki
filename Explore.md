@@ -23,5 +23,5 @@ yoda provides a few exploration facilitations which can help finding your way th
    overview of descriptions of selected topics.
 * \<u> topic
    open one of the topics shown in the output of execution of word "topics" above:  
-   specify the number which is written left of the topic name as "u".
+   specify the number which is written left of the topic name as "u".  
    Not all topics have been filled with informative text at this time.
