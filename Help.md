@@ -1,7 +1,7 @@
 Help is of course appreciated, especially in the fields where yoda is lacking.
 
 ### Documentation
-For immediate help, not requiring a lot of preparations, a word toa id documenting yet
+For immediate help, not requiring a lot of preparations, a word to aid documenting yet
 undocumented words has been provided.  
 Assuming that yoda can be run, its documentation directory exists and has been populated,
 and a suitable editor can be found, executing  
