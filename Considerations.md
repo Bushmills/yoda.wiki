@@ -18,3 +18,6 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     this would make it unnecessary to come up with some weird wording for what the acronym "yoda" stands for -
     yoda would then merely be the numeric radix 36 representation of the name 0x18afde and mostly used because
     of matter of convenience.
+
+* thinking of changing function name prefix from "function" to "yoda"
+    to make it immediately clear who is respondable for a function with such a name.
