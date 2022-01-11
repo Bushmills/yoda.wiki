@@ -20,4 +20,4 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     of matter of convenience.
 
 * #### thinking of changing function name prefix from "function" to "yoda"
-    to make it immediately clear who is respondable for a function with such a name.
+    to make it immediately clear who is responsable for a function with such a name.
