@@ -14,7 +14,7 @@ opens that file in the editor. All it takes now is filling the gaps, especially 
 and description, of the words under description. Save the edited files, eventually commit and
 push those to your remote clone, and issue a pull request.
 As many words match their Forth counterparts, even without detailed knowledge of yoda is it
-be possible to create a valuable contribution this way.  
+possible to create a valuable contribution this way.  
 Words picked for documenting are apparently in random order, reducing boredom.
 
 ### Testing
