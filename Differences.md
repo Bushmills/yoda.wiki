@@ -1,16 +1,26 @@
 * concepts:  
-    (optional) forward references  
-    not exactly a purely incremental compiler
+   * (optional) forward references  
+   * not exactly a purely incremental compiler
+      * semicolon triggers compilation. Up to then are words only buffered.  
+        This allows the compiler to do post processing the word, useful for
+         * replacing code sequences against more efficient functional equivalents.
+         * delegating some compilation tasks from words to post processing.  
+           For example, create ... does> defining words are ripped apart by the
+           post processor. The run time "does>" part is stored separately, to
+           give the define time words semantics applicator easier access to run
+           time code. Mind you, this is bash targeted, which doesn't allow to simply
+           point instruction pointer inside of a function. 
 
 * specific words where deviating from ANS:  
     - <#  
       expects single, not double.  
       yoda doesn't know doubles and has no support for those  
     - / mod /mod are truncating, not floored  
+      This may change, though
     - query  
-      actually not sure  
+      doesn't exist. Instead there's query$ which utilises string stack to store input.
     - evaluate  
-      actually not sure  
+      not exposed. Instead, evaluate$ takes input from string stack (where query$ puts it)
     - abort, ?abort  
       most likely somewhat different  
     - quit  
@@ -21,12 +31,10 @@
       return stack is not used to hold return addresses. yoda won't complain if "return stack" is used in an unbalanced way.  
     - parse  ( c -- )  ( string: -- $1 )  
       parses input for delimiting character with ASCII c and places parsed portion as top item on string stack
-    - convert  ( x -- ) ( string: -- $1 )  
-      converts numeric x to string, pushed to string stack  
-    - from / from$   replace read-file for inclusion of source.  
+    - convert, uconvert  ( n / u -- ) ( string: -- $1 )  
+      convert signed or unsigned numeric n or u to string, pushed to string stack  
+    - from / from$   include yoda source code
       while from parses a space delimited string from input, from$ takes file name from string stack.  
       Files without slash in their name are searched for through list of library dirs (configuration item).  
       from works nicely with forward referenced items in resolving library files which aren't conditionally  
       included from postlib:   need ( word ) foo from ( file ) bar
-
- 
