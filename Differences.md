@@ -37,4 +37,4 @@
       While from parses a space delimited string from input, from$ takes file name from string stack.  
       Files without slash in their name are searched for through list of library dirs (configuration item).  
       from works nicely with forward referenced items in resolving library files which aren't conditionally  
-      included from postlib:   need ( word ) foo from ( file ) bar
+      included from postlib:   need word from libfile
