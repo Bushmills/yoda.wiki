@@ -33,8 +33,8 @@
       parses input for delimiting character with ASCII c and places parsed portion as top item on string stack
     - convert, uconvert  ( n / u -- ) ( string: -- $1 )  
       convert signed or unsigned numeric n or u to string, pushed to string stack  
-    - from / from$   include yoda source code
-      while from parses a space delimited string from input, from$ takes file name from string stack.  
+    - from / from$   include yoda source code  
+      While from parses a space delimited string from input, from$ takes file name from string stack.  
       Files without slash in their name are searched for through list of library dirs (configuration item).  
       from works nicely with forward referenced items in resolving library files which aren't conditionally  
       included from postlib:   need ( word ) foo from ( file ) bar
