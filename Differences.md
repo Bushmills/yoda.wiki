@@ -16,7 +16,7 @@
       expects single, not double.  
       yoda doesn't know doubles and has no support for those  
     - `/` `mod` `/mod` are truncating, not floored  
-      This may change, though
+      I consider changing these to produce floored results
     - `query`  
       doesn't exist. Instead there's `query$` which utilises string stack to store input.
     - `evaluate`  
