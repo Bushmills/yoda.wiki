@@ -7,7 +7,8 @@ Items I'm not sure whether adding or implementing those would be of advantage.
 * #### move interpreter into primitives and launch from there, rather than compiling from postlib when needed
     seriously considering this, launching quit when no command line was specified.  
     That's happening already now, though quit is still forward referenced and compiled from library, which should
-    render yoda unwilling to start without command line parameters if library isn't present.
+    render yoda unwilling to start without command line parameters if library isn't present. Given that quit is a
+    mere few lines, I'll probably move it.
 
 * #### move help text to separate file.
     Parse text, allowing some sort of hyperlinking -> integrated documentation wiki, which could at the same time
