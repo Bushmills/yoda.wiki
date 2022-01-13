@@ -32,3 +32,12 @@ Porting this back to Forth is feasible, but not trivial. Reason is that I "tweak
 Meant to compare performance is also the reason for the complete lack of any dynamic optimisation scheme which takes arena contents into account.
 (while I get a throughput of about 275,000,000 cells per second on my notebook computer with native code compiled from this Game of Life implementation, yoda tops out at about 2500, which is a factor of more than 100,000 times slower than compiled native code).  
 Original motivation for chosing Conway's Game of Life was the idea to try an implementation on a board which has coprocessor support for pixel convolutions (as result of having a [Kendryte K210 SOC](https://github.com/kendryte) on board), allowing evaluation of Life with hardware support, and having a software-only reference.
+
+### compiler output
+A word `.hex` is compiled by nteractively entering it, then tried, and finally the compiler is printed.  
+Green text is input, white text is yoda output.  
+`#>type` is not a typo: number conversion takes place on string stack, `#>type` circumvents unpacking the string to memory where
+`type` could output it character by character, by outputting top string stack item directly. Possibly one of the first things peepholing
+may be able to catch.
+
+![example compiler output](http://snap.scarydevilmonastery.net/1642034890690052874d.png)
