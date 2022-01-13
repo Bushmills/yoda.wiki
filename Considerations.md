@@ -4,7 +4,7 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     I tend towards building from source, possibly from a load- and configure-file, rather than saving a snapshot
     which may be harder to recreate, and am therefore inclined to skip such a feature.
 
-* #### move interpreter into primitives and launch from there, rather than compiling from postlib when needed
+* #### move interpreter from postlib to yoda, launch as already defined word rather than compiling from postlib when needed
     that has already happened.
 
 * #### move help text to separate file.
