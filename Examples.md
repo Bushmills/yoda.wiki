@@ -34,7 +34,7 @@ Meant to compare performance is also the reason for the complete lack of any dyn
 Original motivation for chosing Conway's Game of Life was the idea to try an implementation on a board which has coprocessor support for pixel convolutions (as result of having a [Kendryte K210 SOC](https://github.com/kendryte) on board), allowing evaluation of Life with hardware support, and having a software-only reference.
 
 ### compiler output
-Here a word `.hex` is compiled by interactively entering it, then tried, and finally the compiler is printed.  
+Here a word `.hex` is compiled by interactively entering it, then tried, and finally the compiler is printed. Never mind that most of the functionality of `.hex` is already covered by `.`  
 Green text is input, white text is yoda output.  
 `#>type` is not a typo: number conversion takes place on string stack, `#>type` circumvents unpacking the string to memory where
 `type` could output it character by character, by outputting top string stack item directly. Possibly one of the first things peepholing
