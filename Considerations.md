@@ -64,4 +64,11 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     * prevents needing to parse lines and lines of non-included code until
     the lines supplying the needed code are encountered.
 
+    Most of the above has already been implemented and needs some
+    more rigorous testing and removal of duplicate code resp. better
+    factoring. Some libraries have been converted to a more or less
+    one-word-one-file format, which does away with the need of a lot of
+    conditional compilation (or rather, skipping unwanted code). Also,
+    postlib is now completely empty because of it, and could possibly
+    be removed now.
     
