@@ -34,3 +34,34 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     solution with curl or GET.
     With curl available, executing "topic1" should give a test output of
     one remotely stored topic.
+
+* #### resolving forward references from library
+    I've been undecided where the golden middle can be found for forward
+    references resolved through postlib. The choice needed to be taken
+    comes from this situtation:  
+    * there is no dependency file, which lets compiler know which lib
+      contains which words  
+    Consequence is that when it's looked for source if a a forward
+    referenced word, postlib either needs to be very long (containing
+    many potential forward references) or overly detailed (telling through
+    conditional compilation what lib to load in response to what words
+    are unresolved). Also, the resolving granularity of included source
+    files tends to be not very high, as well as sometimes protected from
+    reloading.
+    I'm thinking of trying out this scheme:  
+    * each word goes into its own file (or small number of closely related
+    words)
+    * each file carries in its first line the names of those words it
+      could resolve
+    * files may be split out over sub directories  
+
+    This would
+    * provide high granularity (that is, compiles only what's actually needed)
+    * result in a very short postlib
+    * offer a simple way of "dependency file" generation to locate the files
+    containing the definitions of the word(s) the compiler is interested
+    in.
+    * prevents needing to parse lines and lines of non-included code until
+    the lines supplying the needed code are encountered.
+
+    
