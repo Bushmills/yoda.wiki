@@ -44,3 +44,10 @@ Items I'm not sure whether adding or implementing those would be of advantage.
 
     The above needs some more rigorous testing, as it's all rather fresh
     now.
+
+* #### read dependency file into memory
+    * word name as key into a hashed array, file name written into record.
+       * should increase speed of locating unresolved word source,
+         by not shelling to awk for every word, scanning the dependency
+         file.
+       * could also aid removing awk dependency from yoda
