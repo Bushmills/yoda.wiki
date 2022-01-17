@@ -19,17 +19,6 @@ yoda provides a few exploration facilitations which can help finding your way th
 * `doc`  
    similar to `about`, but open about text in the editor.  
    Example: `doc quit`
-* `help`  
-   a page of static help text
-* `topics`  
-   overview of descriptions of selected topics.  
-   I might remove those and instead link to github pages
-* `topic`  
-   open one of the topics shown in the output of execution of word `topics` above:  
-   specify the number which is written left of the topic name as "u".  
-   Not all topics have been filled with informative text at this time.  
-   Example: `1 topic`  
-   I might remove those and instead link to github pages  
 * `crossref`  
    produces a list of bash function names, along with their corresponding yoda word names.
    Usually you wouldn't be interested in the bash function names that much, but there are
@@ -39,5 +28,4 @@ yoda provides a few exploration facilitations which can help finding your way th
    To convert a single word name to its function name, tick it and prepend the function name prefix,
    which is by default "yoda_". Example:   `' words .`  ( may give 1264, in which case function name
    is yoda_1264. Actual number may be different, though)
-   
    
