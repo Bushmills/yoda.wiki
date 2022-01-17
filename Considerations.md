@@ -5,11 +5,6 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     configure-file, rather than saving a snapshot which may be harder
     to recreate, and am therefore inclined to skip such a feature.
 
-* #### move help text to separate file.
-    Parse text, allowing some sort of hyperlinking -> integrated
-    documentation wiki, which could at the same time serve as a
-    demonstration for yoda code.
-
 * #### rename yoda to 0x18afde
     this would make it unnecessary to come up with some weird wording for
     what the acronym "yoda" stands for - yoda would then merely be the
@@ -17,8 +12,9 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     because of matter of convenience.
 
 * #### remove topics documentation items and link to github wiki instead.
-    or wget/curl them from yoda files directory if not locally installed,
-    for a choice of offline/online texts
+    done, in favour of (yet unfinished but functional) online/offline/cached
+    online topics reading. What it needs now is some sort of simple
+    documentation browser for navigating through pages, hyperlink style.  
 
 * #### remote documentation 
     I'm currently experimenting with documentation remotely accessed and
