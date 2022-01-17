@@ -12,21 +12,9 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     because of matter of convenience.
 
 * #### remove topics documentation items and link to github wiki instead.
-    done, in favour of (yet unfinished but functional) online/offline/cached
+    done, in favour of (unfinished but functional) online/offline/cached
     online topics reading. What it needs now is some sort of simple
     documentation browser for navigating through pages, hyperlink style.  
-
-* #### remote documentation 
-    I'm currently experimenting with documentation remotely accessed and
-    read from github on request, as online documentation. While raw text
-    documentation files need a web transfer utility like GET or curl, wiki
-    style markdown pages rely on presence of pandoc for conversion to plain
-    text. Given that the advantage of markdown are rather limited when
-    converting to plain text anyway, the overhead for pandoc may not justify
-    the limited benefits, and I tend towards the lower threshold plain text
-    solution with curl or GET.
-    With curl available, executing "topic1" should give a test output of
-    one remotely stored topic.
 
 * #### change how forward references from library are found
     mostly done.
