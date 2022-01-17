@@ -5,12 +5,12 @@ A handful of examples to demonstrate similarities (and differences) follow:
 Here are two memory dump utilities which should need only most minor modifications to also compile
 with many Forths:
 
-* [memory dump 1](https://github.com/Bushmills/yoda/blob/main/lib/dump): byte sized hex output with character dump.
+* [memory dump 1](https://github.com/Bushmills/yoda/blob/main/lib/tools/dump): byte sized hex output with character dump.
     This dump utility produces output with a look you're probably quite familiar with:
 ![hex dump screenshot](http://snap.scarydevilmonastery.net/github/1641730405154866116d.png)
 
 
-* [memory dump 2](https://github.com/Bushmills/yoda/blob/main/lib/wdump): cell sized hex output, no character dump.
+* [memory dump 2](https://github.com/Bushmills/yoda/blob/main/lib/tools/wdump): cell sized hex output, no character dump.
     Width of hex output is automatically adjusted to varying cell bit width which can be set to any values between
     8 and 63 in yoda.conf, no need for multiples of 8.
 ![wdump screenshot](http://snap.scarydevilmonastery.net/github/1641730745526669803d.png)
@@ -25,7 +25,7 @@ Hardly any language introduced doesn't come with a very inefficient recursive im
 [inefficient recursive fibonacci](https://github.com/Bushmills/yoda/blob/main/tests/fibo) The first definition, fibo, implements it, with comments showing syntactical correspondence with what you may be more familiar with. Forth would generally lack the "lest" flow control construct, but shouldn't pose problems with adding it. "lest" is a conditional exit, the functional equivalent to "0= ?exit" when compiled into a word, and doing the equivalent of "0= if 0 parse 2drop then", ignoring rest of input line, when used in interpretative mode.
 
 ### section toys
-[Conway's Game of Life](https://github.com/Bushmills/yoda/blob/main/tests/gol) Originally coded as a benchmark, this was ported to yoda for the same purpose, allowing a rough performance comparison, and now published following a request for some yoda demonstration code at a time when there wasn't much of it.
+[Conway's Game of Life](https://github.com/Bushmills/yoda/blob/main/demo/gol) Originally coded as a benchmark, this was ported to yoda for the same purpose, allowing a rough performance comparison, and now published following a request for some yoda demonstration code at a time when there wasn't much of it.
 ![Conway's Game of Life screenshot](http://snap.scarydevilmonastery.net/github/1641733656632906681d.png)
 
 Porting this back to Forth is feasible, but not trivial. Reason is that I "tweaked" this version a tiny bit, taking advantage of a few aspects of yoda to remove a few words originally meant to generalise this code, foremost that a yoda cell holds one integer. I also use yoda's string stack for output, but, on the up side, added the "table" defining word - other versions don't, as its use would often introduce a small but measurable performance hitch. Not so with yoda, generated code is identical with pedestrian code  ( create ...  value , value ,    and later   cells table + @ ), therfore no performance loss but slighly increased readability.
