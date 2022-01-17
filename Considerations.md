@@ -44,3 +44,7 @@ Items I'm not sure whether adding or implementing those would be of advantage.
 
     The above needs some more rigorous testing, as it's all rather fresh
     now.
+
+* #### thinking of removing logging.
+    That was useful for a while, but yoda is in a state now where this
+    only introduces some overhead without adding much benefit  
