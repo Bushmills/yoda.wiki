@@ -10,7 +10,8 @@ yoda provides a few exploration facilitations which can help finding your way th
    Requires either a supported editor, or adding support for those not yet supported (which is  
    generally easy to do). Editor needs to be able to jump to specified line.  
    Example: `review quit`  
-   The currently supported editors are [these](https://github.com/Bushmills/yoda/blob/main/lib/fix), and also
+   The currently supported editors are
+   [these](https://github.com/Bushmills/yoda/blob/main/lib/tools/fix), and also
    how support for those was added.
 * `about`  
    show information about word  
