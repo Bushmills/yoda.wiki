@@ -34,8 +34,6 @@
     - `from` / `from$`   include yoda source code
       While `from` parses a space delimited string from input, `from$` takes file name from string stack.
       Files without slash in their name are searched for through list of library dirs (configuration item).
-      `from` works nicely with forward referenced items in resolving library files which aren't conditionally
-      included from postlib:   `need word from libfile`
 
 * Implementation
 
@@ -53,9 +51,7 @@
       the functionality necessary for compiling a program already prior to
       beginning of compilation.  Instead can it resolve those after compilation
       on a need-to-include base.  This allows for a more automatic and
-      comfortable library inclusion management.  The library "postlib",
-      referenced during resolve passes, exists for this purpose: compile nothing
-      from it, unless needed.  This mechanism is similar to Tom Almy's cforth.
+      comfortable library inclusion management. 
     * yoda has now eliminated immediate words. While the word "immediate"
       still exists and is used, its semantics are different: it causes moving
       the header of last word into the compiler context vocabulary, rather than

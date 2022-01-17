@@ -5,9 +5,6 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     configure-file, rather than saving a snapshot which may be harder
     to recreate, and am therefore inclined to skip such a feature.
 
-* #### move `quit` from postlib to yoda, launch as already defined word rather than compiling from postlib when needed
-    that has already happened.
-
 * #### move help text to separate file.
     Parse text, allowing some sort of hyperlinking -> integrated
     documentation wiki, which could at the same time serve as a
@@ -70,5 +67,5 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     one-word-one-file format, which does away with the need of a lot of
     conditional compilation (or rather, skipping unwanted code). Also,
     postlib is now completely empty because of it, and could possibly
-    be removed now.
+    be removed now. ed: has been removed now.
     
