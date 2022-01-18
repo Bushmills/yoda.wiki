@@ -65,3 +65,13 @@
       latter to yield a function name.  function names have numerical components
       for this purpose, therefore are execution tokens still represented by
       integers.
+    * Not sure whether this is actually a deviation. Standards don't seem to
+      be very clear about this:   flow control construct can not span does>
+      in yoda. does> compiles an end-of-function to the defining word, and
+      seperates the does> part, therefore it won't be compiled into the same
+      function which contains the define part. In fact, it won't be compiled
+      into any function until a word is defined by using the define part.
+      A flow control construct in bash can't span these distinct code
+      spaces. Example:  
+      `: foo  create  if does> @ then`  ;  can not be compiled in yoda.  
+      Neither can  `: foo  begin create does> again ;`
