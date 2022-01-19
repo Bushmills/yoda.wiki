@@ -11,13 +11,13 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     numeric radix 36 representation of the name 0x18afde and mostly used
     because of matter of convenience.
 
-* #### remove topics documentation items and link to github wiki instead.
+* #### remove topics documentation items and link to github wiki instead.  
     done, in favour of (unfinished but functional) online/offline/cached
     online topics reading. What it needs now is some sort of simple
     documentation browser for navigating through pages, hyperlink style.  
 
-* #### change how forward references from library are found
-    mostly done.
+* #### change how forward references from library are found  
+    done.
     * postlib has been removed.
     * dependency file is used and can be generated easily.
     * parts of library have been broken up into single word files.
@@ -42,7 +42,10 @@ Items I'm not sure whether adding or implementing those would be of advantage.
       those situations demanding conditional compilation.
     * Code muting has been removed: Obsoleted.
 
-* #### read dependency file into memory
+* #### read dependency file into memory  
+    Done. turn on or off in yoda.conf, through variable cache_dependencies.  
+    when enabled, dependency on external program awk is dropped.  
+    Speed increase is less than hoped for.  
     * word name as key into a hashed array, file name written into record.
        * should increase speed of locating unresolved word source,
          by not shelling to awk for every word, scanning the dependency
