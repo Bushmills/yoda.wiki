@@ -15,7 +15,8 @@ yoda provides a few exploration facilitations which can help finding your way th
    how support for those was added.
 * `about`  
    show information about word  
-   at this time, for only about half of all words has information been written, with tendency increasing.  
+   at this time, for about two thrids of all words has information been written,
+   with tendency increasing.  
    Example: `about quit`
 * `doc`  
    similar to `about`, but open about text in the editor.  
