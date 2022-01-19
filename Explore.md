@@ -11,11 +11,11 @@ yoda provides a few exploration facilitations which can help finding your way th
    generally easy to do). Editor needs to be able to jump to specified line.  
    Example: `review quit`  
    The currently supported editors are
-   [these](https://github.com/Bushmills/yoda/blob/main/lib/tools/fix), and also
-   how support for those was added.
+   [these](https://github.com/Bushmills/yoda/blob/main/lib/tools/fix). This
+   file is also where and how support for additional editors is added.  
 * `about`  
    show information about word  
-   at this time, for about two thrids of all words has information been written,
+   at this time, for about two thirds of all words has information been written,
    with tendency increasing.  
    Example: `about quit`
 * `doc`  
