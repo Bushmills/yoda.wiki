@@ -51,3 +51,10 @@ Items I'm not sure whether adding or implementing those would be of advantage.
          by not shelling to awk for every word, scanning the dependency
          file.
        * could also aid removing awk dependency from yoda
+
+* #### wondering whether zshell may be preferable for using git  
+    as bash appears to be capable of correcting minor errors in directory
+    names only.  I've been typing "gut push" and now also for a change
+    "gut pull" so many times, and while it is comforting to know that
+    bash doesn't know how to pull guts, the mere thought of pulled guts
+    makes me feel uneasy.
