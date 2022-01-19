@@ -37,13 +37,10 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     * no need to parse lines and lines of non-included code until
       the lines supplying the needed code are encountered.  
       This speeded up resolving of forward references.
-    * Most, if not all, conditional compilation has been removed.
-      Possibly, the complex and unattractive code muting could be
-      removed entirely from yoda because of elimination of need for
-      skipping unneeded code.
-
-    The above needs some more rigorous testing, as it's all rather fresh
-    now.
+    * Conditional compilation has been removed: Obsoleted.
+      flow control words lest, unlest and done should be enough to deal with
+      those situations demanding conditional compilation.
+    * Code muting has been removed: Obsoleted.
 
 * #### read dependency file into memory
     * word name as key into a hashed array, file name written into record.
