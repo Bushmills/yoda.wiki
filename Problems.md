@@ -5,5 +5,11 @@
 * Can't pipe input to yoda  
    yoda <<< "words"  
    echo "words" | yoda  
-Those will fail.
-   yoda "words" will be accepted
+
+Those will fail. while "words" will be initially executed,
+input doesn't catch the condition that it run out of it,
+and repeats querying.  
+It should "bye" instead.
+
+   yoda "words" will be accepted, and exit to calling shell after execution.
+
