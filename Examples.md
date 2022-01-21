@@ -62,9 +62,10 @@ now that instantresolve has been enabled by default, here's a short session log 
 The included "hello" word comes [from this lib file](https://github.com/Bushmills/yoda/blob/main/lib/test/hello),
 which exists for testing purposes only. yoda knows what file to load because of the "provides:" line, which is used by
 the dependencies generator.
-Resolving words from library in such an automatic way will also enable forward references, so that non-excisting words which
+Resolving words from library in such an automatic way will also enable forward references, so that non-existing words which
 "hello" may want to compile are marked automatically as needed, and attempted to get resolved upon completion of loading the
-file.
+file.  "instantresolve" deals with unknown words encountered during interpreting, "forwardrefs" takes care of unknown words
+during compilation. These can be turned on and off independently of each other.
 
 
 ### compiler output
