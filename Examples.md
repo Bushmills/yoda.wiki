@@ -64,18 +64,18 @@ which exists for testing purposes only. yoda knows what file to load because of 
 the dependencies generator.
 Resolving words from library in such an automatic way will also enable forward references, so that non-existing words which
 "hello" may want to compile are marked automatically as needed, and attempted to get resolved upon completion of loading the
-file.  "instantresolve" deals with unknown words encountered during interpreting, "forwardrefs" takes care of unknown words
+file.  `instantresolve` deals with unknown words encountered during interpreting, `forwardrefs` takes care of unknown words
 during compilation. These can be turned on and off independently of each other.
 
 Another, similar session log shows the list of files growing as result of automatically including unknown words:
 ![files before and after instant resolving](http://snap.scarydevilmonastery.net/github/1642774383011639590d.png)
-Neither of the words `red` and `fg` were known initially, but both were executed, as the red coloured "ok" in next
+Neither the word `red` nor `fg` were known initially, but both were executed, as the red coloured "ok" on next
 line demonstrates. 4 files were included in order to compile those:
 [colours](https://github.com/Bushmills/yoda/blob/main/lib/screen/colours) needed a defining word
-`[enum](https://github.com/Bushmills/yoda/blob/main/lib/defining/enum)` which it loaded
-and compiled as well, file `fg` to set the text foreground colour needed a version of
-[tput which accepts one argument](https://github.com/Bushmills/yoda/blob/main/lib/screen/tput1).  
-The earlier already compiled `page` for clearing the screen had the already compile tput0, a zero argument tput.
+[`enum`](https://github.com/Bushmills/yoda/blob/main/lib/defining/enum) which it loaded
+and compiled. Word `fg` to set the text foreground colour needed a version of
+[tput which accepts one argument](https://github.com/Bushmills/yoda/blob/main/lib/screen/tput1), which was
+compiled too. The earlier already compiled `page` for clearing the screen included tput0, a zero argument tput.
 
 ### compiler output
 Here a word `.hex` is compiled by interactively entering it, then tried, and finally the generated function is printed.
