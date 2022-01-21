@@ -55,6 +55,11 @@ Original motivation for chosing Conway's Game of Life was the idea to try an imp
 has coprocessor support for pixel convolutions (as result of having a [Kendryte K210 SOC](https://github.com/kendryte)
 on board), allowing evaluation of Life with hardware support, and having a software-only reference.
 
+### demonstration of "instant resolving" in action
+now that instantresolve has been enabled by default, here's a short session log how it works:
+![instant resolving in operation](http://snap.scarydevilmonastery.net/github/1642773111843217605d.png)
+
+
 ### compiler output
 Here a word `.hex` is compiled by interactively entering it, then tried, and finally the generated function is printed.
 Never mind that most of the functionality of `.hex` is already covered by `.` which could have been reused here.  
