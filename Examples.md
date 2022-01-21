@@ -56,7 +56,7 @@ has coprocessor support for pixel convolutions (as result of having a [Kendryte 
 on board), allowing evaluation of Life with hardware support, and having a software-only reference.
 
 ### demonstration of "instant resolving" in action
-now that instantresolve has been enabled by default, here's a short session log how it works:
+now that instantresolve has been enabled by default, here's a short session log how it works. As always, green is what I entered, white are yoda replies:  
 ![instant resolving in operation](http://snap.scarydevilmonastery.net/github/1642773111843217605d.png)
 
 
