@@ -59,6 +59,13 @@ on board), allowing evaluation of Life with hardware support, and having a softw
 now that instantresolve has been enabled by default, here's a short session log how it works. As always, green is what I entered, white are yoda replies:  
 ![instant resolving in operation](http://snap.scarydevilmonastery.net/github/1642773111843217605d.png)
 
+The included "hello" words comes [from this lib file](https://github.com/Bushmills/yoda/blob/main/lib/test/hello),
+which exists for testing purposes only. yoda knows what file to load because of the "provides:" line, which is used by
+the dependencies generator.
+Resolving words from library in such an automatic way will also enable forward references, so that non-excisting words which
+"hello" may want to compile are marked automatically as needed, and attempted to get resolved upon completion of loading the
+file.
+
 
 ### compiler output
 Here a word `.hex` is compiled by interactively entering it, then tried, and finally the generated function is printed.
