@@ -7,4 +7,4 @@ Welcome to the yoda wiki!
 * [Wishing to help?](Help)
 * [Thoughts and Considerations](Considerations)
 
-* [Topics](Topics)
+* [Topics and HowTo](Topics)
