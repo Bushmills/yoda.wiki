@@ -2,7 +2,7 @@
 
 As usual, green is user input, white are yoda responses.  
 
-`+f` turns forward references on. The complementary -f turns them off.  
+`+f` turns forward references on. The complementary -f turns them off again.  
 Not to confuse with instant resolving, though the applied mechanisms are roughly the same:  forwardrefs relate to an attempt to compile (yet) unknown words, as demonstrated on the line  `: foo bar ;`  
 `bar` isn't know at that time, but compiles nevertheless.  
 After that, the prompt shows a (1) in parenthesies. This is an indicator of the count of (yet) unresolved words, caused by the unknown "bar" word.  
