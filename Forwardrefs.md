@@ -14,6 +14,8 @@ Now `foo` calls `bar`, and `bar` calls `hello`, both the result of forward refer
 ![Session 1](http://snap.scarydevilmonastery.net/github/1642985163914354202d.png)
 
 
+***
+
 
 The not-to-be-confused-with instant resolves pertain to resolving unknown words from library which were entered while interpreting, for immediate execution. Here's an example how this looks like:  
 
