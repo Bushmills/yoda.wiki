@@ -16,6 +16,9 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     find a word, it attempts to compile it through the satisfy mechanism,
     then produces the now existing xt. word not found will still be
     produced if satisfy can't resolve the word.
+    Counter indication:  tick is sometimes used to interactively check
+    presence of a specific word. It may be unwanted to include and 
+    compile the word as consequence of such a test.
 
 * #### wondering whether zshell may be preferable for using git  
     as bash appears to be capable of correcting minor errors in directory
