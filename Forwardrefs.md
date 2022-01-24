@@ -15,7 +15,7 @@ Now `foo` calls `bar`, and `bar` calls `hello`, both the result of forward refer
 
 
 
-The not-to-be-confused-with instant resolves pertain to resolving unknown words from library which where entered while interpreting, for immediate execution. Here's an example how this looks like:  
+The not-to-be-confused-with instant resolves pertain to resolving unknown words from library which were entered while interpreting, for immediate execution. Here's an example how this looks like:  
 
 ![Session 2](http://snap.scarydevilmonastery.net/github/1642986552686547624d.png)
 
