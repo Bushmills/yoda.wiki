@@ -56,7 +56,7 @@ has coprocessor support for pixel convolutions (as result of having a [Kendryte 
 on board), allowing evaluation of Life with hardware support, and having a software-only reference.
 
 ### demonstration of "instant resolving" in action  
-moved to [HowTos and Topics -> Forward Refs](https://github.com/Bushmills/yoda/wiki/Forwardrefs)
+moved to [Topics and HowTo -> Forward Refs](https://github.com/Bushmills/yoda/wiki/Forwardrefs)
 
 ### compiler output
 Here a word `.hex` is compiled by interactively entering it, then tried, and finally the generated function is printed.
