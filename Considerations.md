@@ -26,3 +26,8 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     "gut pull" so many times, and while it is comforting to know that
     bash doesn't know how to pull guts, the mere thought of pulled guts
     makes me feel uneasy.
+
+* #### memory
+    Thinking of examining what ways and methods exist to allocate memory and
+    access it by displacment/offset, by pointing a variable to base address of
+    allocated RAM, as alternative to virtualising memory through a bash array.
