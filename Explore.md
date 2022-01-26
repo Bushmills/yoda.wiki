@@ -15,7 +15,7 @@ yoda provides a few exploration facilitations which can help finding your way th
    file is also where and how support for additional editors is added.  
 * `about`  
    show information about word  
-   at this time, for about two thirds of all words has information been written,
+   at this time, for about three quarters of all words has information been written,
    with tendency increasing.  
    Example: `about quit`
 * `doc`  
