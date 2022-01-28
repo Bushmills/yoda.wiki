@@ -15,8 +15,8 @@ yoda provides a few exploration facilitations which can help finding your way th
    file is also where and how support for additional editors is added.  
 * `about`  
    show information about word  
-   at this time, for about three quarters of all words has information been written,
-   with tendency increasing.  
+   The progress of documenting words can be taken from the
+   [words directory description line](https://github.com/Bushmills/yoda/tree/main/doc)  
    Example: `about quit`
 * `doc`  
    similar to `about`, but open about text in the editor.  
