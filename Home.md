@@ -1,5 +1,6 @@
 Welcome to the yoda wiki!
 
+* [Why?](Why)
 * [Where yoda differs from Forth](Differences)
 * [Example code](Examples)
 * [How to explore yoda?](Explore)
