@@ -31,3 +31,14 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     Thinking of examining what ways and methods exist to allocate memory and
     access it by displacment/offset, by pointing a variable to base address of
     allocated RAM, as alternative to virtualising memory through a bash array.
+
+* #### thinking of temporary headers
+    akin to "compiled", "interpreted", "headerless", "inline":  "transient"
+    "from" would initialise a (nestable) list for those.
+    when (nestable) loading of file completes, those headers are trashed.
+    Meant to clean out all those factoring words in libraries with little
+    potential for reuse.  After all, as they can be set as inlineable, there's
+    no penalty in even massive factoring - except a potential wealth of defined
+    but unused headers.
+    As far I was occasionally using trash or trash$ where applicable, but think
+    that a semi-automatic cleanup may be preferable.
