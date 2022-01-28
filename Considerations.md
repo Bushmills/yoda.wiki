@@ -17,10 +17,10 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     then produces the now existing xt. word not found will still be
     produced if satisfy can't resolve the word.
     Counter indication:  tick is sometimes used to interactively check
-    presence of a specific word. It may be unwanted to include and 
+    presence of a specific word. It may be unwanted to include and
     compile the word as consequence of such a test.
 
-* #### wondering whether zshell may be preferable for using git  
+* #### wondering whether zshell may be preferable for using git
     as bash appears to be capable of correcting minor errors in directory
     names only.  I've been typing "gut push" and now also for a change
     "gut pull" so many times, and while it is comforting to know that
@@ -33,6 +33,10 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     allocated RAM, as alternative to virtualising memory through a bash array.
 
 * #### thinking of temporary headers
+    done. could call them "local" instead, but "local" may cause confusion
+    with local vars.  transient headers are local to the file they've been
+    created in.
+
     akin to "compiled", "interpreted", "headerless", "inline":  "transient"
     "from" would initialise a (nestable) list for those.
     when (nestable) loading of file completes, those headers are trashed.
