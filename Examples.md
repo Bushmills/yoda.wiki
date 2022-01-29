@@ -102,4 +102,4 @@ The final `transient` instructs yoda to forget `push` at the end of the file. It
 
 Because `columns` and `lines` are marked as `inline` words, no calls to them will be compiled. Instead will their code bodies be inserted into the word which compiles them. Here this is `screensize`, and the reason why it contains those two push operations.
 
-
+`columns` and `lines` can be defined such that they don't need or use a transient helper word such as `push`, but generated code will be less efficient (if it is allowed to speak of "efficient" with a bash script executing).
