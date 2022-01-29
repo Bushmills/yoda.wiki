@@ -74,3 +74,8 @@ very simple:  determine screen size.
 Conveniently these values are already stored in environment variables, so what can be simpler than reading the values of two variables and push them to stack?  
 Right. here we go:  
 [screensize library](https://github.com/Bushmills/yoda/blob/main/lib/screen/screensize)
+
+diassembling screensize shows:  
+![disassembly of screensize](http://snap.scarydevilmonastery.net/github/1643420513378012000d.png)
+
+
