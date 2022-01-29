@@ -83,9 +83,20 @@ So what happened between these two?
 `$COLUMNS` is the variable with its contents pushed. The `push` takes care of that.  
 `lines` differs from `columns` only by variable name, therefore the same will apply.  
 
+`"$COLUMNS"` is pushed to string stack, but without the double quotes. So it will sit
+on the stack as string `$COLUMNS`  
+That's the first thing `push` is taking care of: It puts double quotes around `$COLUMNS`, because bash likes its assignments to be double quoted.  
 
+Next line pushes the stack push instructions as string to string stack. Because join$ wants them in different order, they are swapped first.  
+After `join$` will those two operation components be merged to one single string stack item:  
+`s[++sp]="$COLUMNS"`  
+which is exactly the instruction we want `columns` to perform.  
+That's what `use$` takes care of. It generates a bash function with top string stack item contents as
+function body, and associates `columns` with that functions such that when `columns` is executed, that function is called.  
+The final `transient` instructs yoda to forget `push` at the end of the file. It will have done its job by then, and isn't needed any longer.
 
-
-
-
+`: push`  ( -- $1 )
+      `quote$`                        \ put double quotes around variable name
+      `"s[++sp]=" swap$ join$`        \ prepend stack push operation
+      `use$  ;   transient`           \ set instruction as run time semantics
 
