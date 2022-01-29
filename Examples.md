@@ -95,8 +95,8 @@ That's what `use$` takes care of. It generates a bash function with top string s
 function body, and associates `columns` with that functions such that when `columns` is executed, that function is called.  
 The final `transient` instructs yoda to forget `push` at the end of the file. It will have done its job by then, and isn't needed any longer.
 
-`: push`  ( -- $1 )
-      `quote$`                        \ put double quotes around variable name
-      `"s[++sp]=" swap$ join$`        \ prepend stack push operation
-      `use$  ;   transient`           \ set instruction as run time semantics
+`: push`  ( -- $1 )  
+      `quote$`                        \ put double quotes around variable name  
+      `"s[++sp]=" swap$ join$`        \ prepend stack push operation  
+      `use$  ;   transient`           \ set instruction as run time semantics  
 
