@@ -66,3 +66,11 @@ Green text is input, white text is yoda output.
 memory where `type` could output it character by character, by outputting top string stack item directly. Possibly
 one of the first things peepholing may be able to catch.  
 ![example compiler output](http://snap.scarydevilmonastery.net/github/1642034890690052874d.png)
+
+### yoda acrobatics
+Some techniques allows by yoda may have no direct equivalents in Forth.  
+Here's an example, taken from a library file from the screen category. The function it implements is
+very simple:  determine screen size.  
+Conveniently these values are already stored in environment variables, so what can be simpler than reading the values of two variables and push them to stack?  
+Right. here we go:  
+[screensize library](https://github.com/Bushmills/yoda/blob/main/lib/screen/screensize)
