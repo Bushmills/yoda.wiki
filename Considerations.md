@@ -32,17 +32,10 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     access it by displacment/offset, by pointing a variable to base address of
     allocated RAM, as alternative to virtualising memory through a bash array.
 
-* #### thinking of temporary headers
-    done. could call them "local" instead, but "local" may cause confusion
-    with local vars.  transient headers are local to the file they've been
-    created in.
+* #### should I consider all headers in lib files transient unless listed in `provides:`
+    As those libraries inform dependency generator about the words they supply, those
+    not specified will appear in dictionary without a clear indication why they're there.
+    Currently, those clearly not overly useful words are manually marked as discardable,
+    using "transient". I wonder whether it makes sense to consider all words transient
+    unless marked as those the library file provides.
 
-    akin to "compiled", "interpreted", "headerless", "inline":  "transient"
-    "from" would initialise a (nestable) list for those.
-    when (nestable) loading of file completes, those headers are trashed.
-    Meant to clean out all those factoring words in libraries with little
-    potential for reuse.  After all, as they can be set as inlineable, there's
-    no penalty in even massive factoring - except a potential wealth of defined
-    but unused headers.
-    As far I was occasionally using trash or trash$ where applicable, but think
-    that a semi-automatic cleanup may be preferable.
