@@ -78,4 +78,12 @@ Right. here we go:
 diassembling screensize shows:  
 ![disassembly of screensize](http://snap.scarydevilmonastery.net/github/1643420513378012000d.png)
 
+So what happened between these two?
+`create columns ( -- u )     "$COLUMNS" push        inline`  seems to be clear. $COLUMNS is the variable with its contents pushed. The `push` takes care of that.  
+lines only differs by variable name, therefore the same will apply.
+
+
+
+
+
 
