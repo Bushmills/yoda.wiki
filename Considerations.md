@@ -39,3 +39,4 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     using "transient". I wonder whether it makes sense to consider all words transient
     unless marked as those the library file provides.
 
+* #### convert and convert$ should swap names
