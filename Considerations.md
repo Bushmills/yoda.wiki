@@ -40,3 +40,20 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     unless marked as those the library file provides.
 
 * #### convert and convert$ should swap names
+
+* #### I think of trying to drop line parsing words, in favour of string
+    stack item consuming words. For many words, both variants exist, which
+    seems unnecessary. string item consumers seem to me more Forth-like than
+    input parsing words, and parameters are more easily passed.
+    10 "ten" constant   may look a tad unusual, just as
+    "10 for i . next"  "foo" :  
+    but consider that   "filename" from   is easier to pass filename to
+    than  from filename, making for example adding extensions, trying different
+    directories as path a lot, or inserting a test of file existing easier.
+    As Forth users ought to be familiar with the notion of operand precding
+    operator, extending that principle to strings seems to be a very logical
+    step, increasing consistency:
+    "wordname" '
+    : foo  ["wordname"] [']    ;
+    : foo  [ "wordname" ] [']   ;
+    : foo  [ "wordname" ' ] literal  ;
