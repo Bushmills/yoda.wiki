@@ -30,4 +30,10 @@ yoda provides a few exploration facilitations which can help finding your way th
    To convert a single word name to its function name, tick it and prepend the function name prefix,
    which is by default "yoda_". Example:   `' words .`  ( may give 1264, in which case function name
    is yoda_1264. Actual number may be different, though)
-   
+
+words for exploration added to library:  
+* `category`  
+   substring search the "category:" field of words docs for input string, then print the contents
+   of the "name:" field of the matching files.  
+   An example session shown below. As always, text in green colour is input:  
+   ![screenshot example session using category](http://snap.scarydevilmonastery.net/github/1644329037905594408d.png)
