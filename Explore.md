@@ -37,5 +37,5 @@ words for exploration added to library:
 
 * `p`
    followed by a word name, this shows the first line of its source.  
-   This required that the word has been loaded from file. For interactively created words, `see` can
+   This requires that the word has been loaded from file. For interactively created words, `see` can
    be used.
