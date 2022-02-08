@@ -14,10 +14,7 @@ yoda provides a few exploration facilitations which can help finding your way th
    [these](https://github.com/Bushmills/yoda/blob/main/lib/tools/fix). This
    file is also where and how support for additional editors is added.  
 * `about`  
-   show information about word  
-   The progress of documenting words can be taken from the
-   [words directory description line](https://github.com/Bushmills/yoda/tree/main/doc)  
-   Example: `about quit`
+   show information about word.
 * `doc`  
    similar to `about`, but open about text in the editor.  
    Example: `doc quit`
@@ -37,3 +34,8 @@ words for exploration added to library:
    of the "name:" field of the matching files.  
    An example session shown below. As always, text in green colour is input:  
    ![screenshot example session using category](http://snap.scarydevilmonastery.net/github/1644329037905594408d.png)
+
+* `p`
+   followed by a word name, this shows the first line of its source.  
+   This required that the word has been loaded from file. For interactively created words, `see` can
+   be used.
