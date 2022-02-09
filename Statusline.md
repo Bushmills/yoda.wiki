@@ -36,7 +36,7 @@ The possibly more obscure item on statusline are described in the following rund
    * width of an integer in bits.
    * Set in yoda.conf
 * `6 20 -5`
-   * A stack dump of the top max 9 items.
+   * A stack dump of the top max 9 stack items.
    * Respects base, so status line may become too long for a single line with binary numbers or lots
      of large numbers with different radix.
 
