@@ -6,8 +6,7 @@ undocumented words has been provided.
 Assuming that yoda can be run, its documentation directory exists and has been populated,
 and a suitable editor can be found, executing  
 
-`yoda undoc`
-
+`yoda undoc`   (note: all core words documented, this will now not find any more words)
 
 will look for another yet undocumented word, create a partly filled in template file and
 opens that file in the editor. All it takes now is filling the gaps, especially stack effects
