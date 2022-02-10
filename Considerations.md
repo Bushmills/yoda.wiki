@@ -54,6 +54,10 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     operator, extending that principle to strings seems to be a very logical
     step, increasing consistency:  
     "wordname" '  
-    : foo  ["wordname"] [']    ;  
-    : foo  [ "wordname" ] [']   ;  
-    : foo  [ "wordname" ' ] literal  ;  
+
+    An issue may arise because of possible needed nested double quotes.  
+
+     "["wordname"]     [']"      "foo" :  
+     "[ "wordname" ]   [']"      "foo" :  
+     "[ "wordname" ' ] literal"  "foo" :  
+
