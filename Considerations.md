@@ -53,7 +53,7 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     As Forth users ought to be familiar with the notion of operand precding
     operator, extending that principle to strings seems to be a very logical
     step, increasing consistency:
-    "wordname" '
-    : foo  ["wordname"] [']    ;
-    : foo  [ "wordname" ] [']   ;
-    : foo  [ "wordname" ' ] literal  ;
+    "wordname" '  
+    : foo  ["wordname"] [']    ;  
+    : foo  [ "wordname" ] [']   ;  
+    : foo  [ "wordname" ' ] literal  ;  
