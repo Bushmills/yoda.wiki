@@ -52,7 +52,7 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     directories as path a lot, or inserting a test of file existing easier.
     As Forth users ought to be familiar with the notion of operand precding
     operator, extending that principle to strings seems to be a very logical
-    step, increasing consistency:
+    step, increasing consistency:  
     "wordname" '  
     : foo  ["wordname"] [']    ;  
     : foo  [ "wordname" ] [']   ;  
