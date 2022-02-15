@@ -99,7 +99,7 @@
 [`*`](https://forth-standard.org/standard/core/Times) [word:[star]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:[star])  
 [`*/`](https://forth-standard.org/standard/core/TimesDiv) [word:[star][slash]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:[star][slash])  
 [`swap`](https://forth-standard.org/standard/core/SWAP) [word:swap](https://github.com/Bushmills/yoda/blob/main/doc/words/word:swap)  
-[`[']`](https://forth-standard.org/standard/core/BracketTick) [word:[[tick]]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:[[tick]])  
+[`[']`](https://forth-standard.org/standard/core/BracketTick) [word:\[\'\]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:[[tick]])  
 [`true`](https://forth-standard.org/standard/core/TRUE) [word:true](https://github.com/Bushmills/yoda/blob/main/doc/words/word:true)  
 [`tuck`](https://forth-standard.org/standard/core/TUCK) [word:tuck](https://github.com/Bushmills/yoda/blob/main/doc/words/word:tuck)  
 [`type`](https://forth-standard.org/standard/core/TYPE) [word:type](https://github.com/Bushmills/yoda/blob/main/doc/words/word:type)  
