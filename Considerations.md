@@ -46,18 +46,25 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     seems unnecessary. string item consumers seem to me more Forth-like than
     input parsing words, and parameters are more easily passed.
     10 "ten" constant   may look a tad unusual, just as
-    "10 for i . next"  "foo" :  
+    "10 for i . next"  "foo" :
     but consider that   "filename" from   is easier to pass filename to
     than  from filename, making for example adding extensions, trying different
     directories as path a lot, or inserting a test of file existing easier.
     As Forth users ought to be familiar with the notion of operand precding
     operator, extending that principle to strings seems to be a very logical
-    step, increasing consistency:  
-    "wordname" '  
+    step, increasing consistency:
+    "wordname" '
 
-    An issue may arise because of possible needed nested double quotes.  
+    An issue may arise because of possible needed nested double quotes.
 
-     "["wordname"]     [']"      "foo" :  
-     "[ "wordname" ]   [']"      "foo" :  
-     "[ "wordname" ' ] literal"  "foo" :  
+     "["wordname"]     [']"      "foo" :
+     "[ "wordname" ]   [']"      "foo" :
+     "[ "wordname" ' ] literal"  "foo" :
 
+* #### Trying out scalar type data structures, by undimensioned default behaving
+    like variables or values, but being resizable in "rho". Just the same, operators
+    taking account of underlying operand dimensions, with some added specifically for
+    multi dimensionals, like rotation, intersection etc.  A bit APL like, but processed
+    from left to right, rather than from right to left. Possibly with the difference that
+    if there's no final assignement, results will stay on stack rather than being printed
+    to output. As this would be sort of APL backwards, the proper name might be LPA.
