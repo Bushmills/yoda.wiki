@@ -68,3 +68,9 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     from left to right, rather than from right to left. Possibly with the difference that
     if there's no final assignement, results will stay on stack rather than being printed
     to output. As this would be sort of APL backwards, the proper name might be LPA.
+
+* #### lists of wordlists may not only contain wordlists (by wid)
+    but also other lists of wordlists.
+
+* #### wordlist properties per wordlist:  case sensitivity, implied search prefix,
+    event hooks, visibility, rw/ro
