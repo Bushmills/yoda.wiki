@@ -108,4 +108,5 @@
 [`u<`](https://forth-standard.org/standard/core/Uless) [word:u[ls]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:u[ls])  
 [`u.r`](https://forth-standard.org/standard/core/UDotR) [word:u.r](https://github.com/Bushmills/yoda/blob/main/doc/words/word:u.r)  
 [`variable`](https://forth-standard.org/standard/core/VARIABLE) [word:variable](https://github.com/Bushmills/yoda/blob/main/doc/words/word:variable)  
+[`vocabulary`]() [word:vocabulary](https://github.com/Bushmills/yoda/blob/main/doc/words/word:vocabulary)  
 [`xor`](https://forth-standard.org/standard/core/XOR) [word:xor](https://github.com/Bushmills/yoda/blob/main/doc/words/word:xor)  
