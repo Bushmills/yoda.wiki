@@ -93,6 +93,7 @@
 [`.s`](https://forth-standard.org/standard/tools/DotS) [word:.s](https://github.com/Bushmills/yoda/blob/main/doc/words/word:.s)  
 [`see`](https://forth-standard.org/standard/tools/SEE) [word:see](https://github.com/Bushmills/yoda/blob/main/doc/words/word:see)  
 [`set-current`](https://forth-standard.org/standard/search/SET-CURRENT) [word:set-current](https://github.com/Bushmills/yoda/blob/main/doc/words/word:set-current)  
+[`s>d`](https://forth-standard.org/standard/core/StoD) [word:s[gt]d](https://github.com/Bushmills/yoda/blob/main/doc/words/word:s[gt]d)  
 [`/`](https://forth-standard.org/standard/core/Div) [word:[slash]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:[slash])  
 [`space`](https://forth-standard.org/standard/core/SPACE) [word:space](https://github.com/Bushmills/yoda/blob/main/doc/words/word:space)  
 [`spaces`](https://forth-standard.org/standard/core/SPACES) [word:spaces](https://github.com/Bushmills/yoda/blob/main/doc/words/word:spaces)  
