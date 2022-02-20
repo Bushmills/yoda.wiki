@@ -44,6 +44,7 @@
 [`defer`](https://forth-standard.org/standard/core/DEFER) [word:defer](https://github.com/Bushmills/yoda/blob/main/doc/words/word:defer)  
 [`definitions`](https://forth-standard.org/standard/search/DEFINITIONS) [word:definitions](https://github.com/Bushmills/yoda/blob/main/doc/words/word:definitions)  
 [`depth`](https://forth-standard.org/standard/core/DEPTH) [word:depth](https://github.com/Bushmills/yoda/blob/main/doc/words/word:depth)  
+[`does>`](https://forth-standard.org/standard/core/DOES) [word:does[gt]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:does[gt])  
 [`drop`](https://forth-standard.org/standard/core/DROP) [word:drop](https://github.com/Bushmills/yoda/blob/main/doc/words/word:drop)  
 [`dup`](https://forth-standard.org/standard/core/DUP) [word:dup](https://github.com/Bushmills/yoda/blob/main/doc/words/word:dup)  
 [`emit`](https://forth-standard.org/standard/core/EMIT) [word:emit](https://github.com/Bushmills/yoda/blob/main/doc/words/word:emit)  
@@ -109,4 +110,5 @@
 [`u<`](https://forth-standard.org/standard/core/Uless) [word:u[ls]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:u[ls])  
 [`u.r`](https://forth-standard.org/standard/core/UDotR) [word:u.r](https://github.com/Bushmills/yoda/blob/main/doc/words/word:u.r)  
 [`variable`](https://forth-standard.org/standard/core/VARIABLE) [word:variable](https://github.com/Bushmills/yoda/blob/main/doc/words/word:variable)  
+[`words`]() [word:words](https://github.com/Bushmills/yoda/blob/main/doc/words/word:words)  
 [`xor`](https://forth-standard.org/standard/core/XOR) [word:xor](https://github.com/Bushmills/yoda/blob/main/doc/words/word:xor)  
