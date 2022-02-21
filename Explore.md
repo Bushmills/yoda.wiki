@@ -38,4 +38,8 @@ words for exploration added to library:
 * `p`
    followed by a word name, this shows the first line of its source.  
    This requires that the word has been loaded from file. For interactively created words, `see` can
-   be used.
+   be used.  
+   Actually not very useful - this was added with the idea that stack diagram would be on that line, but more often than not will those be on a different line. Potential removal candidate.  
+
+* `changes`
+   shows what has changed between previous version and currently running version.  
