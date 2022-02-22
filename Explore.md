@@ -45,5 +45,5 @@ words for exploration added to library:
    shows what has changed between previous version and currently running version.  
 
 * `concerning`
-   followed by a string to search for, will look through word docs for matches and list the word names
+   followed by a string to search for will look through word docs for matches and list the word names
    with string in their documentation.
