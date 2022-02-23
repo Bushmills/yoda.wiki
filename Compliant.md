@@ -21,6 +21,7 @@
 [`2*`](https://forth-standard.org/standard/core/TwoTimes) [word:2[star]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:2[star])  
 [`2swap`](https://forth-standard.org/standard/core/TwoSWAP) [word:2swap](https://github.com/Bushmills/yoda/blob/main/doc/words/word:2swap)  
 [`abort`](https://forth-standard.org/standard/core/ABORT) [word:abort](https://github.com/Bushmills/yoda/blob/main/doc/words/word:abort)  
+[`abort"`](https://forth-standard.org/standard/core/ABORTq) [word:abort"](https://github.com/Bushmills/yoda/blob/main/doc/words/word:abort")  
 [`abs`](https://forth-standard.org/standard/core/ABS) [word:abs](https://github.com/Bushmills/yoda/blob/main/doc/words/word:abs)  
 [`allot`](https://forth-standard.org/standard/core/ALLOT) [word:allot](https://github.com/Bushmills/yoda/blob/main/doc/words/word:allot)  
 [`also`](https://forth-standard.org/standard/search/ALSO) [word:also](https://github.com/Bushmills/yoda/blob/main/doc/words/word:also)  
