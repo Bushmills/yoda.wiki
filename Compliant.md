@@ -83,6 +83,7 @@
 [`over`](https://forth-standard.org/standard/core/OVER) [word:over](https://github.com/Bushmills/yoda/blob/main/doc/words/word:over)  
 [`page`](https://forth-standard.org/standard/facility/PAGE) [word:page](https://github.com/Bushmills/yoda/blob/main/doc/words/word:page)  
 [`pick`](https://forth-standard.org/standard/core/PICK) [word:pick](https://github.com/Bushmills/yoda/blob/main/doc/words/word:pick)  
+[`postpone`](https://forth-standard.org/standard/core/POSTPONE) [word:postpone](https://github.com/Bushmills/yoda/blob/main/doc/words/word:postpone)  
 [`previous`](https://forth-standard.org/standard/search/PREVIOUS) [word:previous](https://github.com/Bushmills/yoda/blob/main/doc/words/word:previous)  
 [`?dup`](https://forth-standard.org/standard/core/qDUP) [word:[qmrk]dup](https://github.com/Bushmills/yoda/blob/main/doc/words/word:[qmrk]dup)  
 [`.r`](https://forth-standard.org/standard/core/DotR) [word:.r](https://github.com/Bushmills/yoda/blob/main/doc/words/word:.r)  
