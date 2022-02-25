@@ -75,6 +75,7 @@
 [`hold`](https://forth-standard.org/standard/core/HOLD) [word:hold](https://github.com/Bushmills/yoda/blob/main/doc/words/word:hold)  
 [`holds`](https://forth-standard.org/standard/core/HOLDS) [word:holds](https://github.com/Bushmills/yoda/blob/main/doc/words/word:holds)  
 [`i`](https://forth-standard.org/standard/core/I) [word:i](https://github.com/Bushmills/yoda/blob/main/doc/words/word:i)  
+[`immediate`](https://forth-standard.org/standard/core/IMMEDIATE) [word:immediate](https://github.com/Bushmills/yoda/blob/main/doc/words/word:immediate)  
 [`invert`](https://forth-standard.org/standard/core/INVERT) [word:invert](https://github.com/Bushmills/yoda/blob/main/doc/words/word:invert)  
 [`is`](https://forth-standard.org/standard/core/IS) [word:is](https://github.com/Bushmills/yoda/blob/main/doc/words/word:is)  
 [`j`](https://forth-standard.org/standard/core/J) [word:j](https://github.com/Bushmills/yoda/blob/main/doc/words/word:j)  
