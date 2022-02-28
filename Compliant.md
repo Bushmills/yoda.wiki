@@ -39,6 +39,7 @@
 [`c!`](https://forth-standard.org/standard/core/CStore) [word:c[excl]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:c[excl])  
 [`[char]`](https://forth-standard.org/standard/core/BracketCHAR) [word:[char]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:[char])  
 [`char`](https://forth-standard.org/standard/core/CHAR) [word:char](https://github.com/Bushmills/yoda/blob/main/doc/words/word:char)  
+[`char+`](https://forth-standard.org/standard/core/CHARPlus) [word:char+](https://github.com/Bushmills/yoda/blob/main/doc/words/word:char+)  
 [`compile,`](https://forth-standard.org/standard/core/COMPILEComma) [word:compile,](https://github.com/Bushmills/yoda/blob/main/doc/words/word:compile,)  
 [`constant`](https://forth-standard.org/standard/core/CONSTANT) [word:constant](https://github.com/Bushmills/yoda/blob/main/doc/words/word:constant)  
 [`count`](https://forth-standard.org/standard/core/COUNT) [word:count](https://github.com/Bushmills/yoda/blob/main/doc/words/word:count)  
