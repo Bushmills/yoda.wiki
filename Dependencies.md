@@ -6,7 +6,6 @@ yoda relies on these external program for execution of few words:
 
       grep        # used with dependency based resolving, to build dependency  
                   # file by scanning libraries for lines containing "^provides: "  
-                  # New dependency added:  is  
 
 
 No test for their presence is performed, as those are considered pretty standard
