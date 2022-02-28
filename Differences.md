@@ -14,19 +14,12 @@
            point instruction pointer inside of a function.
 
 * specific words where deviating from ANS:
-    - `<#`
-      expects single, not double.
-      yoda doesn't know doubles and has no support for those
     - `query`
       doesn't exist. Instead there's `query$` which utilises string stack to store input.
     - `evaluate`
       not exposed. Instead, `evaluate$` takes input from string stack (where `query$` puts it)
-    - `abort`, `?abort`
-      most likely somewhat different
     - `quit`
       can't do a "real" warm start. It just - optionally - empties stacks, then nests to a new instance of quit. Not a problem as long as it loops in its infinite loop, but you may want to avoid tapping ctrl-c thousands of times).
-    - `words`
-      without user defined vocabularies, `words` can't display words in only the context vocabulary, as there is none. "context vocabularies" do exist, but not as named vocabularies, made context by executing them. Therefore will `words` just display words in all populated vocabularies (4 exist, but not all of them are necessarily populated), each vocabulary under a header displaying its purpose:  stateless, interpret, compile and unresolved.
     - `r>` `>r`
       return stack is not used to hold return addresses. yoda won't complain if "return stack" is used in an unbalanced way.
     - `convert`, `uconvert`  ( n / u -- ) ( string: -- $1 )
@@ -52,26 +45,11 @@
       beginning of compilation.  Instead can it resolve those after compilation
       on a need-to-include base.  This allows for a more automatic and
       comfortable library inclusion management. 
-    * yoda has now eliminated immediate words. While the word "immediate"
-      still exists and is used, its semantics are different: it causes moving
-      the header of last word into the compiler context vocabulary, rather than
-      marking the word as state smart.  Such a word doesn't have interpret time
-      semantics (and can't be found when not compiling).  For interpret time
-      semantics of such a word, create it again with identical name, and specify
-      only those.  This mechanism is similar to what's used in Chuck Moore's
-      cmforth.
-    * "execution tokens" are extracted from function name associated with a
-      word.  Vice versa, executing code associated with execution token modifies
-      latter to yield a function name.  function names have numerical components
-      for this purpose, therefore are execution tokens still represented by
-      integers.
-    * Not sure whether this is actually a deviation. Standards don't seem to
-      be very clear about this:   flow control construct can not span does>
-      in yoda. does> compiles an end-of-function to the defining word, and
-      seperates the does> part, therefore it won't be compiled into the same
-      function which contains the define part. In fact, it won't be compiled
-      into any function until a word is defined by using the define part.
-      A flow control construct in bash can't span these distinct code
-      spaces. Example:  
-      `: foo  create  if does> @ then`  ;  can not be compiled in yoda.  
-      Neither can  `: foo  begin create does> again ;`
+    * yoda has now eliminated immediate words and replaced against word in
+      context wordlists compileonly and interpretonly, limiting the scope
+      to those such marked words to compiling resp. interpreting. Word in
+      compileonly wordlist will be executed just as well, thereby mimicking
+      words set immediate.
+      Still the word "immediate" exists. It is used to place header of a word
+      marked as such into both compileonly as well as interpretonly wordlists,
+      thereby mimicking immediate words even closer.
