@@ -96,6 +96,7 @@
 [`min`](https://forth-standard.org/standard/core/MIN) [word:min](https://github.com/Bushmills/yoda/blob/main/doc/words/word:min)  
 [`mod`](https://forth-standard.org/standard/core/MOD) [word:mod](https://github.com/Bushmills/yoda/blob/main/doc/words/word:mod)  
 [`move`](https://forth-standard.org/standard/core/MOVE) [word:move](https://github.com/Bushmills/yoda/blob/main/doc/words/word:move)  
+[`m*`](https://forth-standard.org/standard/core/MTimes) [word:m[star]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:m[star])  
 [`negate`](https://forth-standard.org/standard/core/NEGATE) [word:negate](https://github.com/Bushmills/yoda/blob/main/doc/words/word:negate)  
 [`nip`](https://forth-standard.org/standard/core/NIP) [word:nip](https://github.com/Bushmills/yoda/blob/main/doc/words/word:nip)  
 [`only`](https://forth-standard.org/standard/search/ONLY) [word:only](https://github.com/Bushmills/yoda/blob/main/doc/words/word:only)  
