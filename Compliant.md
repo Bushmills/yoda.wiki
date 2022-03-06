@@ -36,6 +36,7 @@
 [`bl`](https://forth-standard.org/standard/core/BL) [word:bl](https://github.com/Bushmills/yoda/blob/main/doc/words/word:bl)  
 [`buffer:`](https://forth-standard.org/standard/core/BUFFERColon) [word:buffer:](https://github.com/Bushmills/yoda/blob/main/doc/words/word:buffer:)  
 [`bye`](https://forth-standard.org/standard/tools/BYE) [word:bye](https://github.com/Bushmills/yoda/blob/main/doc/words/word:bye)  
+[`c"`](https://forth-standard.org/standard/core/Cq) [word:c"](https://github.com/Bushmills/yoda/blob/main/doc/words/word:c")  
 [`c,`](https://forth-standard.org/standard/core/CComma) [word:c,](https://github.com/Bushmills/yoda/blob/main/doc/words/word:c,)  
 [`c@`](https://forth-standard.org/standard/core/CFetch) [word:c@](https://github.com/Bushmills/yoda/blob/main/doc/words/word:c@)  
 [`cell`](https://forth-standard.org/standard/core/CELL) [word:cell](https://github.com/Bushmills/yoda/blob/main/doc/words/word:cell)  
