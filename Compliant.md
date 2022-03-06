@@ -51,6 +51,7 @@
 [`count`](https://forth-standard.org/standard/core/COUNT) [word:count](https://github.com/Bushmills/yoda/blob/main/doc/words/word:count)  
 [`cr`](https://forth-standard.org/standard/core/CR) [word:cr](https://github.com/Bushmills/yoda/blob/main/doc/words/word:cr)  
 [`create`](https://forth-standard.org/standard/core/CREATE) [word:create](https://github.com/Bushmills/yoda/blob/main/doc/words/word:create)  
+[`d+`](https://forth-standard.org/standard/core/DPlus) [word:d+](https://github.com/Bushmills/yoda/blob/main/doc/words/word:d+)  
 [`d.`](https://forth-standard.org/standard/core/Dd) [word:d.](https://github.com/Bushmills/yoda/blob/main/doc/words/word:d.)  
 [`d=`](https://forth-standard.org/standard/double/DEqual) [word:d=](https://github.com/Bushmills/yoda/blob/main/doc/words/word:d=)  
 [`dabs`](https://forth-standard.org/standard/core/DABS) [word:dabs](https://github.com/Bushmills/yoda/blob/main/doc/words/word:dabs)  
