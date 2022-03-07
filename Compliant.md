@@ -150,6 +150,7 @@
 [`um/mod`](https://forth-standard.org/standard/core/UMDivMOD) [word:um[slash]mod](https://github.com/Bushmills/yoda/blob/main/doc/words/word:um[slash]mod)  
 [`um*`](https://forth-standard.org/standard/core/UMTimes) [word:um[star]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:um[star])  
 [`unloop`](https://forth-standard.org/standard/core/UNLOOP) [word:unloop](https://github.com/Bushmills/yoda/blob/main/doc/words/word:unloop)  
+[`unused`](https://forth-standard.org/standard/core/UNUSED) [word:unused](https://github.com/Bushmills/yoda/blob/main/doc/words/word:unused)  
 [`u.r`](https://forth-standard.org/standard/core/UDotR) [word:u.r](https://github.com/Bushmills/yoda/blob/main/doc/words/word:u.r)  
 [`value`](https://forth-standard.org/standard/core/VALUE) [word:value](https://github.com/Bushmills/yoda/blob/main/doc/words/word:value)  
 [`variable`](https://forth-standard.org/standard/core/VARIABLE) [word:variable](https://github.com/Bushmills/yoda/blob/main/doc/words/word:variable)  
