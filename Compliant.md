@@ -154,6 +154,7 @@
 [`u.r`](https://forth-standard.org/standard/core/UDotR) [word:u.r](https://github.com/Bushmills/yoda/blob/main/doc/words/word:u.r)  
 [`value`](https://forth-standard.org/standard/core/VALUE) [word:value](https://github.com/Bushmills/yoda/blob/main/doc/words/word:value)  
 [`variable`](https://forth-standard.org/standard/core/VARIABLE) [word:variable](https://github.com/Bushmills/yoda/blob/main/doc/words/word:variable)  
+[`while`](https://forth-standard.org/standard/core/WHILE) [word:while](https://github.com/Bushmills/yoda/blob/main/doc/words/word:while)  
 [`within`](https://forth-standard.org/standard/core/WITHIN) [word:within](https://github.com/Bushmills/yoda/blob/main/doc/words/word:within)  
 [`word`](https://forth-standard.org/standard/core/WORD) [word:word](https://github.com/Bushmills/yoda/blob/main/doc/words/word:word)  
 [`words`]() [word:words](https://github.com/Bushmills/yoda/blob/main/doc/words/word:words)  
