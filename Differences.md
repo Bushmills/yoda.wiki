@@ -1,3 +1,7 @@
+* as a matter of fact is yoda now much closer to a standard (2012) compliant
+  Forth system than I originally envisioned. Remaining differences, especially
+  missing words, are list in the file [missing](https://github.com/Bushmills/yoda/blob/main/missing)
+
 * concepts:
    * forward referencing of words, either only those compiled to new
      words, or also those called upon while interpreting.
@@ -14,27 +18,18 @@
            point instruction pointer inside of a function.
 
 * specific words where deviating from ANS:
-    - `query`
-      doesn't exist. Instead there's `query$` which utilises string stack to store input.
-    - `evaluate`
-      not exposed. Instead, `evaluate$` takes input from string stack (where `query$` puts it)
-    - `quit`
-      can't do a "real" warm start. It just - optionally - empties stacks, then nests to a new instance of quit. Not a problem as long as it loops in its infinite loop, but you may want to avoid tapping ctrl-c thousands of times).
-    - `r>` `>r`
-      return stack is not used to hold return addresses. yoda won't complain if "return stack" is used in an unbalanced way.
-    - `convert`, `uconvert`  ( n / u -- ) ( string: -- $1 )
-      convert signed or unsigned numeric n or u to string, pushed to string stack
-    - `from` / `from$`   include yoda source code
-      While `from` parses a space delimited string from input, `from$` takes file name from string stack.
-      Files without slash in their name are searched for through list of library dirs (configuration item).
+    - `query` doesn't exist. Instead there's `query$` which utilises string stack
+       to store input.
+    - `quit` can't do a "real" warm start. It just - optionally - empties stacks,
+       then nests to a new instance of quit. Not a huge problem as long as it
+       loops in its infinite loop, but you may want to avoid tapping ctrl-c
+       thousands of times.
 
-* Implementation
-
-    * strings. An additional string stack has been added, entering strings
-      doesn't go through  s"  word. Instead are strings recognised and dealt
-      with by a pattern matching mechanism, invoked on words not found in
-      the dictionary. Literal numbers, ASCII values of single characters,
-      shell commands are subject to the same mechanism.
+* Implementation  
+    * strings. An additional string stack has been added. Strings between
+      double quotes are pushed to string stack.
+      Standard compliant string words s" ." have been provided. These strings
+      are less efficient in yoda than their string stack equivalents
     * there is no virtual machine. Compiling a word creates a bash function,
       containing, from a bash viewpoint, "native code". The yoda interpreter
       operates within the same shell environment as the functions its
@@ -45,11 +40,8 @@
       beginning of compilation.  Instead can it resolve those after compilation
       on a need-to-include base.  This allows for a more automatic and
       comfortable library inclusion management. 
-    * yoda has now eliminated immediate words and replaced against word in
-      context wordlists compileonly and interpretonly, limiting the scope
-      to those such marked words to compiling resp. interpreting. Word in
-      compileonly wordlist will be executed just as well, thereby mimicking
-      words set immediate.
-      Still the word "immediate" exists. It is used to place header of a word
-      marked as such into both compileonly as well as interpretonly wordlists,
-      thereby mimicking immediate words even closer.
+    * yoda has now eliminated immediate words and instead provided a 
+      "compileonly" wordlist. Word can be copied or moved there by executing
+      `immediate` resp. `compiled` after a word has been created.
+      Words in the compileonly wordlist will be executed when encountered
+      during compilation, there mimicking immediate words.
