@@ -1,6 +1,6 @@
 * as a matter of fact is yoda now much closer to a standard (2012) compliant
   Forth system than I originally envisioned. Remaining differences, especially
-  missing words, are list in the file [missing](https://github.com/Bushmills/yoda/blob/main/missing)
+  missing words, are listed in the file [missing](https://github.com/Bushmills/yoda/blob/main/missing)
 
 * concepts:
    * forward referencing of words, either only those compiled to new
