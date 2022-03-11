@@ -68,6 +68,7 @@
 [`drop`](https://forth-standard.org/standard/core/DROP) [word:drop](https://github.com/Bushmills/yoda/blob/main/doc/words/word:drop)  
 [`dup`](https://forth-standard.org/standard/core/DUP) [word:dup](https://github.com/Bushmills/yoda/blob/main/doc/words/word:dup)  
 [`emit`](https://forth-standard.org/standard/core/EMIT) [word:emit](https://github.com/Bushmills/yoda/blob/main/doc/words/word:emit)  
+[`environment?`](https://forth-standard.org/standard/core/ENVIRONMENTq) [word:environment[qmrk]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:environment[qmrk])  
 [`erase`](https://forth-standard.org/standard/core/ERASE) [word:erase](https://github.com/Bushmills/yoda/blob/main/doc/words/word:erase)  
 [`evaluate`](https://forth-standard.org/standard/core/EVALUATE) [word:evaluate](https://github.com/Bushmills/yoda/blob/main/doc/words/word:evaluate)  
 [`+!`](https://forth-standard.org/standard/core/PlusStore) [word:+[excl]](https://github.com/Bushmills/yoda/blob/main/doc/words/word:+[excl])  
