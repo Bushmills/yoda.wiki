@@ -174,5 +174,5 @@
 [`while`](https://forth-standard.org/standard/core/WHILE) [word:while](https://github.com/Bushmills/yoda/blob/main/doc/words/word:while)  
 [`within`](https://forth-standard.org/standard/core/WITHIN) [word:within](https://github.com/Bushmills/yoda/blob/main/doc/words/word:within)  
 [`word`](https://forth-standard.org/standard/core/WORD) [word:word](https://github.com/Bushmills/yoda/blob/main/doc/words/word:word)  
-[`words`]() [word:words](https://github.com/Bushmills/yoda/blob/main/doc/words/word:words)  
+[`words`](https://forth-standard.org/standard/tools/WORDS) [word:words](https://github.com/Bushmills/yoda/blob/main/doc/words/word:words)  
 [`xor`](https://forth-standard.org/standard/core/XOR) [word:xor](https://github.com/Bushmills/yoda/blob/main/doc/words/word:xor)  
