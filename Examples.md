@@ -33,7 +33,7 @@ native code compiled from this Game of Life implementation, yoda tops out at abo
 is a factor of more than 100,000 times slower than compiled native code).  
 Original motivation for choosing Conway's Game of Life was the idea to try an implementation on a board which has coprocessor support for pixel convolutions (as result of having a [Kendryte K210 SOC](https://github.com/kendryte) on board), allowing evaluation of Life with hardware support, and having a software-only reference.
 
-    ### code generation example
+### code generation example
 
     : .chars ( u -- )  2 times 'a' + emit  ;
      ok
