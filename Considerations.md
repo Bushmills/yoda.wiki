@@ -29,13 +29,13 @@ Items I'm not sure whether adding or implementing those would be of advantage.
 
 * #### memory
     Thinking of examining what ways and methods exist to allocate memory and
-    access it by displacment/offset, by pointing a variable to base address of
+    access it by displacement/offset, by pointing a variable to base address of
     allocated RAM, as alternative to virtualising memory through a bash array.
 
 * #### should I consider all headers in lib files transient unless listed in `provides:`
     As those libraries inform dependency generator about the words they supply, those
     not specified will appear in dictionary without a clear indication why they're there.
-    Currently, those clearly not overly useful words are manually marked as discardable,
+    Currently, those clearly not overly useful words are manually marked as discardeable,
     using "transient". I wonder whether it makes sense to consider all words transient
     unless marked as those the library file provides.
 
@@ -50,7 +50,7 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     but consider that   "filename" from   is easier to pass filename to
     than  from filename, making for example adding extensions, trying different
     directories as path a lot, or inserting a test of file existing easier.
-    As Forth users ought to be familiar with the notion of operand precding
+    As Forth users ought to be familiar with the notion of operand preceding
     operator, extending that principle to strings seems to be a very logical
     step, increasing consistency:
     "wordname" '
@@ -62,11 +62,11 @@ Items I'm not sure whether adding or implementing those would be of advantage.
      "[ "wordname" ' ] literal"  "foo" :
 
 * #### Trying out scalar type data structures, by undimensioned default behaving
-    like variables or values, but being resizable in "rho". Just the same, operators
+    like variables or values, but being resizeable in "rho". Just the same, operators
     taking account of underlying operand dimensions, with some added specifically for
     multi dimensionals, like rotation, intersection etc.  A bit APL like, but processed
     from left to right, rather than from right to left. Possibly with the difference that
-    if there's no final assignement, results will stay on stack rather than being printed
+    if there's no final assignment, results will stay on stack rather than being printed
     to output. As this would be sort of APL backwards, the proper name might be LPA.
 
 * #### lists of wordlists may not only contain wordlists (by wid)
