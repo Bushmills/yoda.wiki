@@ -32,3 +32,23 @@ scheme which takes arena contents into account - I want to compare platforms, no
 native code compiled from this Game of Life implementation, yoda tops out at about 2500, which
 is a factor of more than 100,000 times slower than compiled native code).  
 Original motivation for choosing Conway's Game of Life was the idea to try an implementation on a board which has coprocessor support for pixel convolutions (as result of having a [Kendryte K210 SOC](https://github.com/kendryte) on board), allowing evaluation of Life with hardware support, and having a software-only reference.
+
+### code generation example
+    : foo 10 times i u. ;
+     ok  
+
+    foo
+    9 8 7 6 5 4 3 2 1 0  ok
+
+    see foo
+    yoda_1462 () 
+    { 
+        ((s[++sp]=10));
+        ((r[++rp]=i));
+        for ((i=s[sp--]; i--; 1))
+        do
+            ((s[++sp]=i));
+            u.
+        done;
+        ((i=r[rp--]))
+    }
