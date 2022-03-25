@@ -32,6 +32,16 @@ Items I'm not sure whether adding or implementing those would be of advantage.
     access it by displacement/offset, by pointing a variable to base address of
     allocated RAM, as alternative to virtualising memory through a bash array.
 
+* #### combining flags instantresolve and forwardrefs to a single variable with
+    two levels of forward resolving.
+        0: no forward resolving at all. Word must exist, or an error is thrown
+        1: resolve from library only: if a word can be resolved from library:
+            interpretation:  compile and execute
+            compilation:     mark as forward reference, compile the dangling reference,
+                             resolve when finished compiling.
+        2:  interpretation:  like 1
+            compilation:     mark always as forward reference
+
 * #### should I consider all headers in lib files transient unless listed in `provides:`
     As those libraries inform dependency generator about the words they supply, those
     not specified will appear in dictionary without a clear indication why they're there.
