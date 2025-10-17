@@ -7,6 +7,11 @@ yoda relies on these external program for execution of few words:
       grep        # used with dependency based resolving, to build dependency  
                   # file by scanning libraries for lines containing "^provides: "  
 
+      tput        # by default is a status line and coloured user input enabled. These
+                  # use tput for sending terminal control codes for cursor positioning
+                  # and colour changes.
+                  # Turn those off by editing the file "defults", as described in the link below:
+[permanently disable status bar and coloured prompt](https://github.com/Bushmills/yoda/issues/25)
 
 No test for their presence is performed, as those are considered pretty standard
 on any system able to run bash.
